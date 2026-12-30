@@ -1,0 +1,11 @@
+# Go 本地构建缓存
+.gocache/
+.gotmp/
+
+# 运行时生成的日志与临时文件
+*.log
+*.exe~
+gui-test.log
+panel-shot.bmp
+*.bmp
+shot.py
